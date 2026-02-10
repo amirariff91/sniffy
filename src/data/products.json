@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Midnight Oud",
+    "slug": "midnight-oud",
+    "price": 79,
+    "description": "A bold, mysterious fragrance that captures the essence of Malaysian nights. Deep oud wood meets warm amber for a scent that lingers long after midnight.",
+    "notes": {
+      "top": "Bergamot, Saffron",
+      "middle": "Oud Wood, Rose",
+      "base": "Amber, Musk, Sandalwood"
+    },
+    "size": 30,
+    "image": "/images/placeholder-perfume.svg",
+    "badge": "Best Seller"
+  },
+  {
+    "id": 2,
+    "name": "Citrus Rush",
+    "slug": "citrus-rush",
+    "price": 49,
+    "description": "Fresh and energetic — like a splash of tropical sunshine. Perfect for the everyday hustler who wants to smell amazing without trying too hard.",
+    "notes": {
+      "top": "Lemon, Grapefruit, Lime",
+      "middle": "Green Tea, Jasmine",
+      "base": "White Musk, Cedar"
+    },
+    "size": 30,
+    "image": "/images/placeholder-perfume.svg",
+    "badge": "Popular"
+  },
+  {
+    "id": 3,
+    "name": "Vanilla Cloud",
+    "slug": "vanilla-cloud",
+    "price": 59,
+    "description": "Sweet, dreamy, and irresistibly soft. Vanilla Cloud wraps you in a warm, cozy scent that's perfect for date nights and late-night hangouts.",
+    "notes": {
+      "top": "Caramel, Pink Pepper",
+      "middle": "Vanilla Orchid, Tonka Bean",
+      "base": "Benzoin, Cashmeran, Vanilla"
+    },
+    "size": 30,
+    "image": "/images/placeholder-perfume.svg",
+    "badge": null
+  },
+  {
+    "id": 4,
+    "name": "Fresh Linen",
+    "slug": "fresh-linen",
+    "price": 39,
+    "description": "Clean, crisp, and effortlessly cool. Like putting on your favourite shirt straight from the dryer. Simple, fresh, iconic.",
+    "notes": {
+      "top": "Aldehydes, Bergamot",
+      "middle": "Lily of the Valley, Cotton Flower",
+      "base": "White Cedar, Soft Musk"
+    },
+    "size": 30,
+    "image": "/images/placeholder-perfume.svg",
+    "badge": null
+  },
+  {
+    "id": 5,
+    "name": "Bunga Raya",
+    "slug": "bunga-raya",
+    "price": 89,
+    "description": "Inspired by Malaysia's national flower, this floral masterpiece blends tropical blooms with a modern twist. Proudly Malaysian, unapologetically bold.",
+    "notes": {
+      "top": "Hibiscus, Frangipani",
+      "middle": "Ylang Ylang, Tuberose",
+      "base": "Patchouli, Vetiver, Amber"
+    },
+    "size": 50,
+    "image": "/images/placeholder-perfume.svg",
+    "badge": "Limited Edition"
+  },
+  {
+    "id": 6,
+    "name": "Street Smoke",
+    "slug": "street-smoke",
+    "price": 29,
+    "description": "Edgy and rebellious. Smoky incense meets fresh spices for a scent that turns heads in the mamak and the club alike.",
+    "notes": {
+      "top": "Black Pepper, Cardamom",
+      "middle": "Incense, Lavender",
+      "base": "Smoky Vetiver, Leather, Musk"
+    },
+    "size": 15,
+    "image": "/images/placeholder-perfume.svg",
+    "badge": "New"
+  }
+]

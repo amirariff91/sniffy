@@ -1,0 +1,38 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import products from '../../data/products.json';
+---
+
+<Layout title="All Products — Sniffy" description="Browse our collection of affordable luxury fragrances. From RM29. Malaysian perfume brand Sniffy.">
+  <section class="max-w-6xl mx-auto px-4 py-12 md:py-16">
+    <div class="text-center mb-12">
+      <h1 class="font-display text-4xl md:text-5xl font-bold">
+        Our <span class="text-sniffy-yellow">Collection</span>
+      </h1>
+      <p class="text-gray-400 mt-3 max-w-xl mx-auto">
+        Every scent tells a story. Find yours from RM29.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {products.map((product) => (
+        <ProductCard product={product} />
+      ))}
+    </div>
+
+    <!-- Shopee CTA -->
+    <div class="mt-16 text-center bg-sniffy-dark border border-sniffy-gray rounded-2xl p-8 md:p-12">
+      <h2 class="font-display text-2xl font-bold mb-3">
+        Also available on <span class="text-sniffy-yellow">Shopee</span>
+      </h2>
+      <p class="text-gray-400 mb-6">
+        Prefer Shopee? We got you. Free shipping on selected items!
+      </p>
+      <a href="https://shopee.com.my/sniffyhq" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-400 text-white px-6 py-3 rounded-full font-semibold transition-colors">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        Shop on Shopee
+      </a>
+    </div>
+  </section>
+</Layout>
