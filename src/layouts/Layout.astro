@@ -19,11 +19,51 @@ const { title, description = "Sniffy — Malaysian perfume brand. Sniff like a t
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
     
+    <!-- SEO -->
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Sniffy" />
+    <meta name="keywords" content="sniffy, perfume, malaysia, affordable perfume, malaysian perfume brand, minyak wangi murah, perfume murah malaysia, young perfume brand" />
+    <link rel="canonical" href={`https://sniffy.cepathosting.com${Astro.url.pathname}`} />
+    <link rel="sitemap" href="/sitemap.xml" />
+    
     <!-- Open Graph -->
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Sniffy" />
+    <meta property="og:url" content={`https://sniffy.cepathosting.com${Astro.url.pathname}`} />
+    <meta property="og:locale" content="en_MY" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Sniffy",
+      "alternateName": "SniffyHQ",
+      "url": "https://sniffy.cepathosting.com",
+      "description": "Malaysian perfume brand crafting affordable luxury fragrances for young Malaysians.",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Malaysia"
+      },
+      "sameAs": [
+        "https://www.tiktok.com/@my.sniffyhq",
+        "https://instagram.com/mysniffy",
+        "https://shopee.com.my/sniffyhq",
+        "https://linktr.ee/sniffyhq"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+60136092933",
+        "contactType": "sales",
+        "availableLanguage": ["English", "Malay"]
+      }
+    })} />
     
     <title>{title}</title>
   </head>

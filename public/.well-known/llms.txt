@@ -1,0 +1,2 @@
+# See /llms.txt for full Sniffy brand and product information
+# Redirect: https://sniffy.cepathosting.com/llms.txt
